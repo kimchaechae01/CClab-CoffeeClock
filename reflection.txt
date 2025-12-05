@@ -1,0 +1,11 @@
+My experimental clock is based on my daily routine of drinking three cups of iced coffee. The clock shows a transparent cup that fills and empties at different times of day, with ice melting faster than the coffee itself. To me, this feels novel because it replaces the abstract ticking of hours and seconds with something grounded in my own habits. Instead of measuring time mechanically, I can visualize the flow of my day through coffee which is a substance that already shapes my energy and rhythm.
+
+In the ideation phase, I considered three concepts: 
+- a sunflower that opens and closes with the sun
+- a character whose stomach swells and shrinks with hunger
+- the coffee cup routine
+I chose the coffee idea because it is tied to a very personal and consistent pattern in my life. Coffee marks my mornings, afternoons, and evenings, and by turning this routine into a timekeeping system, the clock becomes more than functional.
+
+The design process moved from sketches to pseudocode and then to the p5.js sketch. I refined the coffee and ice interactions so that they felt natural, and I kept everything centered and minimal to emphasize clarity. What makes this unconventional is that it doesn’t “tell” the time with numbers or hands, but with a visual cycle that mirrors lived experience.
+
+Through this assignment, I learned how unconventional clocks can highlight the personal rhythms we often overlook. Time becomes less about efficiency and more about reflection—on what shapes our days, and how those patterns can themselves be a form of keeping time. 
